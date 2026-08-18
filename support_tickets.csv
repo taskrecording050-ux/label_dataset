@@ -1,0 +1,28 @@
+ticket_id,ticket_text,category
+TCK-4023,"Two-factor code never arrives by SMS, locked out of my account.",Account Access
+TCK-4014,The transaction failed twice in a row and now I can't access my account.,Billing Question
+TCK-4004,Requesting a refund - I upgraded by mistake and did not mean to pay for the higher tier.,Billing Question
+TCK-4013,I couldn't pay my invoice because the payment page kept timing out.,Billing Question
+TCK-4022,I can't log in even after resetting my password twice.,Account Access
+TCK-4018,The card was declined but somehow I was billed anyway - please look into a refund.,Billing Question
+TCK-4002,"Please refund me for the annual plan, I cancelled within the trial period but still got billed.",Billing Question
+TCK-4016,Payment did not process and I'm now locked out even though I tried three times.,Billing Question
+TCK-4008,"Please process a refund, the annual charge went through even though I downgraded last week.",Billing Question
+TCK-4019,"I tried to pay and it failed, but a charge still appeared and I'd like it reversed.",Billing Question
+TCK-4007,Can I get a refund? I was double billed on the 3rd and the 5th.,Billing Question
+TCK-4021,"Package says delivered but I never received it, please advise.",Shipping Delay
+TCK-4025,Can you add bulk export for the reports section?,Feature Request
+TCK-4010,"The card on file was declined but I have plenty of funds, please retry the payment.",Billing Question
+TCK-4024,Would love to see dark mode added to the dashboard.,Feature Request
+TCK-4026,"Charged twice again this cycle, need a refund for the extra charge.",Billing - Refund Request
+TCK-4003,My card was charged after I already cancelled. I need this refunded immediately.,Billing Question
+TCK-4027,"Card keeps getting declined at checkout, payment won't go through.",Billing - Payment Failure
+TCK-4017,"My payment failed last week, and now I see I was still charged and want that refunded.",Billing Question
+TCK-4011,I keep getting a payment error when I try to update my billing details.,Billing Question
+TCK-4001,I was charged twice for my subscription this month and want a refund for the duplicate charge.,Billing Question
+TCK-4006,"I want my money back for last month, we never used the seats we paid for.",Billing Question
+TCK-4005,"The charge on my statement is for a plan I never signed up for, please refund it.",Billing Question
+TCK-4009,My payment failed at checkout and now my account shows as suspended.,Billing Question
+TCK-4012,"Our company card was declined this month, can you tell us why the payment did not go through.",Billing Question
+TCK-4020,My order has not arrived and tracking hasn't updated in five days.,Shipping Delay
+TCK-4015,"My bank blocked the payment as suspicious, is there another way to pay this invoice.",Billing Question

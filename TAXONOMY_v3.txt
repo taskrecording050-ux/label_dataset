@@ -1,0 +1,47 @@
+Support ticket category taxonomy — v3
+Last updated: 5 August 2026
+
+CHANGE FROM v2: "Billing Question" has been retired and split into two
+more specific categories. Do not apply "Billing Question" to any ticket
+going forward. Existing rows still carrying it need to be retagged.
+
+--------------------------------------------------------------------
+Billing - Refund Request
+--------------------------------------------------------------------
+Use when the customer is asking for money back, disputing a charge
+they believe was wrong, or reporting they were billed after
+cancelling/downgrading. The defining feature: a charge has already
+gone through and the customer wants it reversed.
+
+Typical language: "refund", "money back", "charged twice", "double
+billed", "charged after I cancelled", "want this reversed".
+
+--------------------------------------------------------------------
+Billing - Payment Failure
+--------------------------------------------------------------------
+Use when the customer is trying to pay and something is stopping
+them — a declined card, a failed transaction, an error at checkout.
+The defining feature: no successful charge has gone through; the
+customer is stuck trying to pay, not trying to get money back.
+
+Typical language: "declined", "payment failed", "couldn't pay",
+"payment error", "locked out", "won't go through".
+
+--------------------------------------------------------------------
+Tickets that mention both
+--------------------------------------------------------------------
+Some tickets describe a failed payment attempt AND a charge that
+went through anyway (e.g. a declined card that was billed regardless
+of the decline, or a retry that resulted in a duplicate charge).
+
+Do not force these into either category. Tag them as AMBIGUOUS - flag
+for review and leave a one-line note on what you saw. These need a
+human to check the actual transaction log, which is outside what the
+ticket text alone can tell you.
+
+--------------------------------------------------------------------
+Everything else
+--------------------------------------------------------------------
+Categories outside Billing (Shipping Delay, Account Access, Feature
+Request, etc.) are unaffected by this change. Leave them exactly as
+they are.
